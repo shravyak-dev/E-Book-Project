@@ -1,1 +1,1 @@
-# E-Book-Project
+The E-Books Audio Reader is a Python-based application that uses file handling to manage book records and converts text into speech. Users can store e-book data in files and listen to the content using text-to-speech technology.
